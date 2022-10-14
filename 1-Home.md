@@ -2,9 +2,6 @@
 [![requirement](https://img.shields.io/badge/IDE-Visual%20Studio%20Code-informational)](https://code.visualstudio.com/docs/?dv=linux64_deb)
 ![ISO](https://img.shields.io/badge/ISO-Linux-blueviolet)
 
-
-# Comparação de estruturas de dados para inserção e remoção de grandes massas de dados</u>
-
 ---
 
 # Problema
