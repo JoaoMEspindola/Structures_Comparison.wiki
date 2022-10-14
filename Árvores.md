@@ -11,6 +11,7 @@
 
 <p align = "justify">A árvore é formada por nós, o primeiro nó é chamado de raiz, e cada nó aponta para outros dois, que são chamados de filhos esquerdo e direito. Os elementos maiores ficam na subárvore direita e os menores na subárvore esquerda.</p>
 
+<img src = "imgs/exemploArvorePesquisa.png">
 
 ## Árvore binária de pesquisa
 
