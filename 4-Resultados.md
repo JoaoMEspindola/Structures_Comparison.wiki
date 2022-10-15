@@ -2,7 +2,7 @@
 
 # Resultados
 
-A fim de comparar a eficiência das estruturas para tal tarefa, deve-se comparar o tempo de processamento de cada uma e tirar uma conclusão de qual poderia ser a melhor escolha para a realização deste exercício. Porém, levarei também em consideração a dificuldade de implementação visto que as estruturas apresentadas na página [Lógica](https://github.com/JoaoMEspindola/Structures_Comparison/wiki/3-L%C3%B3gica) são extremamente simples comparando-as com as Árvores.
+A fim de comparar a eficiência das estruturas para tal tarefa, deve-se comparar o tempo de processamento de cada uma e tirar uma conclusão de qual poderia ser a melhor escolha para a realização deste exercício. Porém, levarei também em consideração a dificuldade de implementação visto que as estruturas apresentadas na página <a href="https://github.com/JoaoMEspindola/Structures_Comparison/wiki/3-L%C3%B3gica" target="_blank" rel="noopener noreferrer">Lógica</a> são extremamente simples comparando-as com as Árvores.
 
 | Entrada: 500|Inserção |Pesquisa| Busca | Total| Dificuldade|
 |-|-|-|-|-|-|
