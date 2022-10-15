@@ -177,4 +177,8 @@ O método de remoção desta estrutura é o que a torna algo de complicada imple
 <p align = center> <img src="imgs/exDeleteFixup.png" width = 50%> </p>
 <p align = center> <i>Figura 7: Método Delete-Fixup da Árvore Red-Black</i></p>
 
+# Referências
+
+[1] CORMEN, Thomas</b>. Algoritmos - Teoria e Prática 3º Ed. São Paulo: ELSEVIER ISBN13, 2012.
+
 </div>
