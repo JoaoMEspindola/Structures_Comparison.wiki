@@ -33,7 +33,7 @@ void insertOnRBRecord(RBTree **t, string file, RBRecord r){//exemplo de inserç�
 
 ## Map, Unordered_Map e Vector
 
-Como foi dito na página de [Árvores](2-%C3%81rvores.md) as implementações das mesmas, exceto a remoção da Árvore Red-Black, fora proporcionada pelo nosso professor <a href = "https://github.com/mpiress"> Michel</a>. Porém, há também a implementação de outras três estruturas no trabalho, o <code>Map</code> que simula uma Árvore RB, o <code>Unordered_Map</code> que simula uma Hash e o <code>Vector</code>, todas essas são funções próprias da linguagem C++ e podem ser encontradas nas seguintes bibliotecas, respectivamente.
+Como foi dito na página de [Árvores](https://github.com/JoaoMEspindola/Structures_Comparison/wiki/2-%C3%81rvores) as implementações das mesmas, exceto a remoção da Árvore Red-Black, fora proporcionada pelo nosso professor <a href = "https://github.com/mpiress"> Michel</a>. Porém, há também a implementação de outras três estruturas no trabalho, o <code>Map</code> que simula uma Árvore RB, o <code>Unordered_Map</code> que simula uma Hash e o <code>Vector</code>, todas essas são funções próprias da linguagem C++ e podem ser encontradas nas seguintes bibliotecas, respectivamente.
 
 - <code>#include "map"</code>
 - <code>#include "unordered_map"</code>
