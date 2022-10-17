@@ -4,6 +4,13 @@
 
 A fim de comparar a eficiência das estruturas para tal tarefa, deve-se comparar o tempo de processamento de cada uma e tirar uma conclusão de qual poderia ser a melhor escolha para a realização deste exercício. Porém, levarei também em consideração a dificuldade de implementação visto que as estruturas apresentadas na página [Lógica](https://github.com/JoaoMEspindola/Structures_Comparison/wiki/3-L%C3%B3gica) são extremamente simples comparando-as com as Árvores.
 
+Como em todo teste de processamento de um determinado programa, deve-se levar em consideração a implementação da estrutura em código e a máquina na qual rodará o programa. Para efeito comparativo dos resultados dos testes a seguir, deve-se mostrar a configuração do computador que os obteve:
+
+- Processador: AMD Ryzen 5 3400G
+- Memória RAM: 16GB 3000mhz
+
+Para a realização de testes, foi utilizado um arquivo <i>.txt</i> adicional denominado <i><b>consulta.txt</i></b> que contém 10.000 pontos flutuantes em que 60% destes estão presentes nos arquivos que o usuário selecionará. Nos arquivos que possuem menos de 10.000 entradas, 60% deste terá pontos que existem no arquivo <i>consulta</i>.
+
 | Entrada: 500|Inserção |Pesquisa| Busca | Total| Dificuldade|
 |-|-|-|-|-|-|
 |<i><p align = center>Árvore AVL</p></i>|0,0003447s|0,0021055s|0,0019439s|0,0043942s|<p align = center>Alta</p>
@@ -61,6 +68,10 @@ Observando os dados inseridos nas tabelas, pode-se construir os seguintes gráfi
 
 Após a análise de todos os dados plotados e demonstrados, pode-se chegar na conclusão que a Árvore Red-Black teve a melhor perfomance dentre as estruturas utilizadas, porém, como sua implementação é bem mais complicada em relação as outras, pode-se trazer como melhor perfomance a Árvore Binária, que demonstrou ótimos tempos e possui um nivel médio de implementação.
 
+Além deste teste, foram feitos outros dois: 
+- O arquivo de consulta possuía quase nenhum ponto flutuante em comum com o arquivo de 500.000 entradas.
+- O arquivo de consulta estava completamente dentro do arquivo de 500.000
 
+O resultado de ambos os novos testes foram coerentes ao teste geral.
 
 </div>
