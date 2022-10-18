@@ -2,7 +2,7 @@
 
 # Estruturas em árvore
 
-## Árvore de pesquisa
+# Árvore de pesquisa
 
 É uma estrutura de dados muito eficiente para armazenar informações quando há necessidade de considerar estes itens:
 
@@ -139,7 +139,7 @@ Estas funções na árvore AVL são basicamente a mesma coisa da Árvore Binári
 <p align = center> <img src="imgs/exemploRotacao.png" width = 60%> </p>
 <p align = center> <i>Figura 3: Exemplo de uma rotação dupla em uma árvore AVL</i></p>
 
-## Árvore Red-Black
+# Árvore Red-Black
 
 As Árvores Red-Black são mais uma estrutura de dados que apresenta uma forma própria de balancear e amenizar a maior desvantagem da Árvore Binária.
 
